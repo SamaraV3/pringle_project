@@ -1,3 +1,15 @@
-This is the repository for my pringle function, a variadic array-printing function written in ARMv8 Assembly.
+# **Pringle Variadic Function**
+Implementation of a custom pringle() function to mimic variadic functions such as C's printf() with extended support for printing arrays
 
-Academic Integrity Note: This repository contains my personal coursework from Stevens Institute of Technology. Please do not copy or reuse code for academic submissions.
+## **Technologies**
+- ARMv8 Assembly
+- GNU Debugger
+
+## **Features**
+- Converts integers to ascii equivalents and concatenates numerical arrays into string format
+- Format string parser created to dynamically handle variadic arguements
+- pringle() function dynamically detects and prints multiple arrays with formatted output
+- Efficient register use and memory management under Linux x86-64 calling conventions
+
+## **Academic Integrity**
+This repository contains my original work for CS 382 at Stevens Institute of Technology. Use of this code for coursework submissions or academic credit is strictly prohibited.
